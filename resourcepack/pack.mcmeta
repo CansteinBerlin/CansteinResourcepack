@@ -1,6 +1,31 @@
 {
-   "pack": {
-      "pack_format": 34,
-      "description": "Canstein Event Resourcepack (v. 2024-0.2)"
-   }
+    "pack": {
+        "pack_format": 15,
+        "supported_formats": {
+            "min_inclusive": 15,
+            "max_inclusive": 97
+        },
+        "min_format": 15,
+        "max_format": [
+            97,
+            99
+        ],
+        "description": "§e§lCanstein §r§b§nEvent§r §6Resourcepack §7(§fv. §22026-§c0.3§7)"
+    },
+    "overlays": {
+        "entries": [
+            {
+                "directory": "modern",
+                "formats": {
+                    "min_inclusive": 46,
+                    "max_inclusive": 97
+                },
+                "min_format": 46,
+                "max_format": [
+                    97,
+                    99
+                ]
+            }
+        ]
+    }
 }

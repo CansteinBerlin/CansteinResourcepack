@@ -4,7 +4,7 @@
 		"layer0": "item/barrier"
 	},
 	"overrides": [
-		{ "predicate": { "custom_model_data": 2}, "model": "item/barrier/check"}
+		{ "predicate": { "custom_model_data": 3}, "model": "item/barrier/check"}
 
 	]
 }
