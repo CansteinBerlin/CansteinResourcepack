@@ -7,13 +7,6 @@ This resource pack can be activated on the server in the latest official version
 ## Table of Contents
 
 - [About](#about)
-- [Canstein Bedrock Resource Pack](#canstein-bedrock-resource-pack)
-  - [Features](#features)
-  - [Supported Platforms](#supported-platforms)
-  - [Installation](#installation)
-  - [Geyser Integration](#geyser-integration)
-  - [Custom Item Mappings](#custom-item-mappings)
-  - [Textures and Sounds](#textures-and-sounds)
 - [Canstein Java Resource Pack](#canstein-java-resource-pack)
   - [Supported Minecraft Versions](#supported-minecraft-versions)
   - [Features](#features-1)
@@ -22,129 +15,15 @@ This resource pack can be activated on the server in the latest official version
   - [Event Audio](#event-audio)
   - [Pack Structure](#pack-structure)
   - [Version-specific Overlay](#version-specific-overlay)
+- [Canstein Bedrock Resource Pack](#canstein-bedrock-resource-pack)
+  - [Features](#features)
+  - [Supported Platforms](#supported-platforms)
+  - [Installation](#installation)
+  - [Geyser Integration](#geyser-integration)
+  - [Custom Item Mappings](#custom-item-mappings)
+  - [Textures and Sounds](#textures-and-sounds)
 
 <br>
-
-# Canstein Bedrock Resource Pack
-
-A Bedrock Edition port of the **Canstein Event Resource Pack**, originally developed for the Canstein-Berlin Minecraft Server Network.
-
-The Bedrock version aims to bring the visual and audio experience of the original Java Edition resource pack to Minecraft Bedrock Edition, including custom textures, items, and event sounds.
-
-## Features
-
-The Bedrock Resource Pack includes:
-
-- Custom item textures from the Java Edition resource pack.
-- Custom item appearances for server-specific items.
-- Custom event sounds and music from the Java Edition resource pack.
-- Adapted textures and assets for Minecraft Bedrock Edition.
-- Support for custom items provided through Geyser mappings.
-
-**The goal is to provide as much of the original Java Edition resource pack experience as possible on Bedrock Edition.**
-
-## Supported Platforms
-
-- Minecraft Bedrock Edition
-- Java Edition servers using Geyser
-- Geyser-based cross-platform multiplayer environments
-
-Compatibility with the new Bedrock Versions.
-
-## Installation
-
-### For Players
-
-If the resource pack is distributed by the server:
-
-1. Join the Canstein-Berlin server using Minecraft Bedrock Edition.
-2. Accept the server's resource pack download prompt.
-3. Wait until the resource pack has finished downloading.
-4. Join the server and enjoy the custom textures and sounds.
-
-If the pack is distributed separately:
-
-1. Download the `.mcpack` file.
-2. Open the file with Minecraft Bedrock Edition.
-3. Minecraft will import the resource pack automatically.
-4. Activate it under **Settings → Global Resources** or in the relevant world settings.
-
-## Geyser Integration
-
-**Important:** The Bedrock Resource Pack alone does not automatically translate Java Edition custom items into their Bedrock equivalents.
-
-When playing on a Java server through Geyser, custom items may require additional Geyser mappings.
-
-Geyser translates Java Edition items into Bedrock-compatible items. Custom item mappings tell Geyser which Bedrock item definition should be used for a particular Java custom item.
-
-### Resource Pack Configuration
-
-The Bedrock Resource Pack must be made available to Bedrock players.
-
-Distribute it through Geyser's resource pack configuration.
-
-## Custom Item Mappings
-
-### Why are mappings necessary?
-
-Java Edition and Bedrock Edition handle custom items differently.
-
-Java custom items often use a vanilla base item combined with `CustomModelData` or other item components.
-
-Bedrock Edition uses its own item definitions and identifiers.
-
-Geyser needs mappings to connect these two systems.
-
-For example:
-
-A Java item using a specific base item and custom model data must be translated into the corresponding Bedrock custom item identifier.
-
-The Bedrock resource pack then provides the appearance of that item.
-
-### Where do the mappings go?
-
-Geyser custom mappings are configured server-side.
-
-They are **not placed inside the Bedrock resource pack**.
-
-Depending on your Geyser version and configuration, custom mappings are defined in the Geyser custom mappings configuration, commonly `custom_mappings.json`.
-
-The Mappings Files can be found in the Folder [./custom_mappings/](custom_mappings/)
-
-Always use the mapping format supported by your installed Geyser version.
-
-**Note:** This example illustrates the relationship between a custom item and its Bedrock identifier. It is not a guaranteed drop-in configuration for every Geyser version. Check the current Geyser documentation for the exact schema and supported mapping properties.
-
-### Important Mapping Rules
-
-- Every custom item must have a matching Bedrock item definition.
-- The identifier in the mapping must match the identifier registered by the Bedrock resource pack.
-- The Java item properties must match the actual items generated by your server.
-- Custom item definitions must be available to Bedrock clients.
-- Missing or incorrect mappings may cause items to appear as vanilla items or otherwise display incorrectly.
-
-## Textures and Sounds
-
-The Bedrock Resource Pack aims to include the textures and sounds from the original Java Edition resource pack.
-
-### Textures
-
-The original Java textures have been adapted for Bedrock Edition where necessary.
-
-This includes custom item textures, block textures, and other visual assets.
-
-Some assets may require a different implementation because Java and Bedrock use different resource pack formats and rendering systems.
-
-> [!NOTE]
-> Not every Java Texture is adapted to bedrock, but a lot
-
-### Sounds
-
-The custom event sounds from the Java Edition pack are also included in the Bedrock version.
-
-The audio files are adapted for Bedrock's sound system.
-
-**Important:** Including a sound in the resource pack does not automatically play it. The server must trigger the corresponding sound through a compatible command, plugin, or other supported mechanism. The mechanism to trigger them is the same as in the Java edition.
 
 # Canstein Java Resource Pack
 
@@ -303,3 +182,124 @@ resourcepack/
 The root `assets/` directory contains the main resource-pack assets. The `modern/` directory is registered as a Minecraft resource-pack overlay in `pack.mcmeta` and contains modern asset definitions. Minecraft selects the overlay according to the format range declared in the metadata.
 
 The supplied overlay entry is configured for formats `75` through `97.1`. Do not remove or rename the `modern/` directory or its overlay entry unless you are intentionally changing the pack's version compatibility.
+
+# Canstein Bedrock Resource Pack
+
+A Bedrock Edition port of the **Canstein Event Resource Pack**, originally developed for the Canstein-Berlin Minecraft Server Network.
+
+The Bedrock version aims to bring the visual and audio experience of the original Java Edition resource pack to Minecraft Bedrock Edition, including custom textures, items, and event sounds.
+
+## Features
+
+The Bedrock Resource Pack includes:
+
+- Custom item textures from the Java Edition resource pack.
+- Custom item appearances for server-specific items.
+- Custom event sounds and music from the Java Edition resource pack.
+- Adapted textures and assets for Minecraft Bedrock Edition.
+- Support for custom items provided through Geyser mappings.
+
+**The goal is to provide as much of the original Java Edition resource pack experience as possible on Bedrock Edition.**
+
+## Supported Platforms
+
+- Minecraft Bedrock Edition
+- Java Edition servers using Geyser
+- Geyser-based cross-platform multiplayer environments
+
+Compatibility with the new Bedrock Versions.
+
+## Installation
+
+### For Players
+
+If the resource pack is distributed by the server:
+
+1. Join the Canstein-Berlin server using Minecraft Bedrock Edition.
+2. Accept the server's resource pack download prompt.
+3. Wait until the resource pack has finished downloading.
+4. Join the server and enjoy the custom textures and sounds.
+
+If the pack is distributed separately:
+
+1. Download the `.mcpack` file.
+2. Open the file with Minecraft Bedrock Edition.
+3. Minecraft will import the resource pack automatically.
+4. Activate it under **Settings → Global Resources** or in the relevant world settings.
+
+## Geyser Integration
+
+**Important:** The Bedrock Resource Pack alone does not automatically translate Java Edition custom items into their Bedrock equivalents.
+
+When playing on a Java server through Geyser, custom items may require additional Geyser mappings.
+
+Geyser translates Java Edition items into Bedrock-compatible items. Custom item mappings tell Geyser which Bedrock item definition should be used for a particular Java custom item.
+
+### Resource Pack Configuration
+
+The Bedrock Resource Pack must be made available to Bedrock players.
+
+Distribute it through Geyser's resource pack configuration.
+
+## Custom Item Mappings
+
+### Why are mappings necessary?
+
+Java Edition and Bedrock Edition handle custom items differently.
+
+Java custom items often use a vanilla base item combined with `CustomModelData` or other item components.
+
+Bedrock Edition uses its own item definitions and identifiers.
+
+Geyser needs mappings to connect these two systems.
+
+For example:
+
+A Java item using a specific base item and custom model data must be translated into the corresponding Bedrock custom item identifier.
+
+The Bedrock resource pack then provides the appearance of that item.
+
+### Where do the mappings go?
+
+Geyser custom mappings are configured server-side.
+
+They are **not placed inside the Bedrock resource pack**.
+
+Depending on your Geyser version and configuration, custom mappings are defined in the Geyser custom mappings configuration, commonly `custom_mappings.json`.
+
+The Mappings Files can be found in the Folder [./custom_mappings/](custom_mappings/)
+
+Always use the mapping format supported by your installed Geyser version.
+
+**Note:** This example illustrates the relationship between a custom item and its Bedrock identifier. It is not a guaranteed drop-in configuration for every Geyser version. Check the current Geyser documentation for the exact schema and supported mapping properties.
+
+### Important Mapping Rules
+
+- Every custom item must have a matching Bedrock item definition.
+- The identifier in the mapping must match the identifier registered by the Bedrock resource pack.
+- The Java item properties must match the actual items generated by your server.
+- Custom item definitions must be available to Bedrock clients.
+- Missing or incorrect mappings may cause items to appear as vanilla items or otherwise display incorrectly.
+
+## Textures and Sounds
+
+The Bedrock Resource Pack aims to include the textures and sounds from the original Java Edition resource pack.
+
+### Textures
+
+The original Java textures have been adapted for Bedrock Edition where necessary.
+
+This includes custom item textures, block textures, and other visual assets.
+
+Some assets may require a different implementation because Java and Bedrock use different resource pack formats and rendering systems.
+
+> [!NOTE]
+> Not every Java Texture is adapted to bedrock, but a lot
+
+### Sounds
+
+The custom event sounds from the Java Edition pack are also included in the Bedrock version.
+
+The audio files are adapted for Bedrock's sound system.
+
+**Important:** Including a sound in the resource pack does not automatically play it. The server must trigger the corresponding sound through a compatible command, plugin, or other supported mechanism. The mechanism to trigger them is the same as in the Java edition.
