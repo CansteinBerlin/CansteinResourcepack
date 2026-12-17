@@ -267,7 +267,7 @@ They are **not placed inside the Bedrock resource pack**.
 
 Depending on your Geyser version and configuration, custom mappings are defined in the Geyser custom mappings configuration, commonly `custom_mappings.json`.
 
-The Mappings Files can be found in the Folder [./custom_mappings/](custom_mappings/)
+The Mappings Files can be found in the Folder [./bedrock/custom_mappings/](bedrock/custom_mappings/)
 
 Always use the mapping format supported by your installed Geyser version.
 
