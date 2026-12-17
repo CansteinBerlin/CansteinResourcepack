@@ -1,46 +1,55 @@
 {
   "bell": {
     "sounds": [
+      "event:bell/bell-1",
       "event:bell/bell-1"
     ]
   },
   "einstieg": {
     "sounds": [
+      "event:einstieg/einstieg",
       "event:einstieg/einstieg"
     ]
   },
   "oh-du-froehliche": {
     "sounds": [
+      "event:oh-du-froehliche/oh-du-froehliche",
       "event:oh-du-froehliche/oh-du-froehliche"
     ]
   },
   "praise": {
     "sounds": [
+      "event:praise/praise",
       "event:praise/praise"
     ]
   },
   "waymaker": {
     "sounds": [
+      "event:waymaker/waymaker",
       "event:waymaker/waymaker"
     ]
   },
   "zweifel": {
     "sounds": [
+      "event:zweifel/zweifel",
       "event:zweifel/zweifel"
     ]
   },
   "der-fels": {
     "sounds": [
+      "event:halloween/der_fels",
       "event:halloween/der_fels"
     ]
   },
   "ocean": {
     "sounds": [
+      "event:halloween/oceans",
       "event:halloween/oceans"
     ]
   },
   "segne-dich": {
     "sounds": [
+      "event:halloween/segne_dich",
       "event:halloween/segne_dich"
     ]
   }

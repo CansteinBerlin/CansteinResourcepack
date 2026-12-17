@@ -1,31 +1,30 @@
 {
-    "pack": {
-        "pack_format": 15,
-        "supported_formats": {
-            "min_inclusive": 15,
-            "max_inclusive": 97
-        },
-        "min_format": 15,
-        "max_format": [
-            97,
-            99
-        ],
-        "description": "§e§lCanstein §r§b§nEvent§r §6Resourcepack §7(§fv. §22026-§c0.3§7)"
+  "pack": {
+    "pack_format": 15,
+    "min_format": [
+      15,
+      0
+    ],
+    "supported_formats": {
+      "min_inclusive": 15,
+      "max_inclusive": 97
     },
-    "overlays": {
-        "entries": [
-            {
-                "directory": "modern",
-                "formats": {
-                    "min_inclusive": 46,
-                    "max_inclusive": 97
-                },
-                "min_format": 46,
-                "max_format": [
-                    97,
-                    99
-                ]
-            }
+    "max_format": [
+      97,
+      0
+    ],
+    "description": "Canstein Event Resourcepack (v.2026-0.1)"
+  },
+  "overlays": {
+    "entries": [
+      {
+        "directory": "modern",
+        "min_format": 75,
+        "max_format": [
+          97,
+          1
         ]
-    }
+      }
+    ]
+  }
 }
