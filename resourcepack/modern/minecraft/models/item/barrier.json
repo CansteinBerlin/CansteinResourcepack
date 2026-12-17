@@ -1,0 +1,10 @@
+{
+	"parent": "item/handheld",
+	"textures": {
+		"layer0": "item/barrier"
+	},
+	"overrides": [
+		{ "predicate": { "custom_model_data": 3}, "model": "item/barrier/check"}
+
+	]
+}
