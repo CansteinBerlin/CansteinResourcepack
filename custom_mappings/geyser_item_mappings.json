@@ -1,0 +1,18 @@
+{
+  "format_version": 2,
+  "items": {
+    "minecraft:barrier": [
+      {
+        "bedrock_identifier": "geyser_mc:item/barrier/check",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_barrier_check_icon"
+          },
+          "dyeable": {}
+        },
+        "custom_model_data": 3,
+        "type": "legacy"
+      }
+    ]
+  }
+}

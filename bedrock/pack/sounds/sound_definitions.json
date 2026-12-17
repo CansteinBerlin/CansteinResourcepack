@@ -1,0 +1,95 @@
+{
+  "format_version": "1.20.20",
+  "sound_definitions": {
+    "event:bell": {
+      "min_distance": 16.0,
+      "max_distance": 32.0,
+      "sounds": [
+        {
+          "name": "sounds/bell/bell-1",
+          "is3D": true
+        }
+      ]
+    },
+    "event:oh-du-froehliche": {
+      "min_distance": 16.0,
+      "max_distance": 32.0,
+      "sounds": [
+        {
+          "name": "sounds/oh-du-froehliche/oh-du-froehliche",
+          "is3D": true
+        }
+      ]
+    },
+    "event:zweifel": {
+      "min_distance": 16.0,
+      "max_distance": 32.0,
+      "sounds": [
+        {
+          "name": "sounds/zweifel/zweifel",
+          "is3D": true
+        }
+      ]
+    },
+    "event:der-fels": {
+      "min_distance": 16.0,
+      "max_distance": 32.0,
+      "sounds": [
+        {
+          "name": "sounds/halloween/der_fels",
+          "is3D": true
+        }
+      ]
+    },
+    "event:praise": {
+      "min_distance": 16.0,
+      "max_distance": 32.0,
+      "sounds": [
+        {
+          "name": "sounds/praise/praise",
+          "is3D": true
+        }
+      ]
+    },
+    "event:waymaker": {
+      "min_distance": 16.0,
+      "max_distance": 32.0,
+      "sounds": [
+        {
+          "name": "sounds/waymaker/waymaker",
+          "is3D": true
+        }
+      ]
+    },
+    "event:einstieg": {
+      "min_distance": 16.0,
+      "max_distance": 32.0,
+      "sounds": [
+        {
+          "name": "sounds/einstieg/einstieg",
+          "is3D": true
+        }
+      ]
+    },
+    "event:ocean": {
+      "min_distance": 16.0,
+      "max_distance": 32.0,
+      "sounds": [
+        {
+          "name": "sounds/halloween/oceans",
+          "is3D": true
+        }
+      ]
+    },
+    "event:segne-dich": {
+      "min_distance": 16.0,
+      "max_distance": 32.0,
+      "sounds": [
+        {
+          "name": "sounds/halloween/segne_dich",
+          "is3D": true
+        }
+      ]
+    }
+  }
+}
