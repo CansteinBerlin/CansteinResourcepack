@@ -1,0 +1,31 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "CansteinResourcepack",
+    "description": "Canstein Event Resourcepack (v. 2026-0.3)",
+    "uuid": "9b91981a-14c3-43a7-a081-0771b0053c3d",
+    "version": [
+      0,
+      0,
+      1
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "name": "CansteinResourcepack",
+      "description": "Canstein Event Resourcepack (v. 2026-0.3)",
+      "uuid": "de99c8eb-ab4a-40e7-b41f-a270e308e7ba",
+      "version": [
+        0,
+        0,
+        1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "rp2",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "geyser_mc.item_barrier_check_icon": {
+      "textures": "textures/item/barrier/check_icon"
+    }
+  }
+}
